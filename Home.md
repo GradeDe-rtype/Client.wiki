@@ -28,14 +28,14 @@ The client is divided into two main components to ensure a clear separation of r
 
 1. **Rendering System**:
  Handles all visual aspects of the game, including rendering game objects, managing animations, and updating the game interface.
- - This component uses **GradeDe**, a custom graphics library built on top of **SFML**, providing a complete encapsulation of SFML's functionalities.
- - This encapsulation ensures flexibility and abstraction, allowing developers to work with a streamlined graphics interface.
+    - This component uses **GradeDe**, a custom graphics library built on top of **SFML**, providing a complete encapsulation of SFML's functionalities.
+    - This encapsulation ensures flexibility and abstraction, allowing developers to work with a streamlined graphics interface.
 
 2. **Network Communication System**:
  Manages communication between the client and the server.
- - Responsible for sending user inputs (e.g., movement, shooting) to the server.
- - Processes and integrates data received from the server, such as game state updates or responses to client actions.
- - Utilizes **RfcArgParser**, a custom library for reading and writing data packets, ensuring compatibility and consistency between client and server communication.
+   - Responsible for sending user inputs (e.g., movement, shooting) to the server.
+   - Processes and integrates data received from the server, such as game state updates or responses to client actions.
+   - Utilizes **RfcArgParser**, a custom library for reading and writing data packets, ensuring compatibility and consistency between client and server communication.
 
 ### **Key Features**
 - **Modular Design**:
@@ -48,12 +48,12 @@ The client is divided into two main components to ensure a clear separation of r
 ### **Libraries Used**
 
 - **Custom Libraries**:
-- **GradeDe**: A custom encapsulation of SFML, used for all graphical and rendering operations.
-- **RfcArgParser**: A library for handling data packets, used to serialize and deserialize networking data.
+  - **GradeDe**: A custom encapsulation of SFML, used for all graphical and rendering operations.
+  - **RfcArgParser**: A library for handling data packets, used to serialize and deserialize networking data.
 
 - **General Libraries**:
-- **SFML**: Provides the underlying graphics functionality.
-- **Boost::Asio**: Used for managing networking and asynchronous I/O operations.
+  - **SFML**: Provides the underlying graphics functionality.
+  - **Boost::Asio**: Used for managing networking and asynchronous I/O operations.
 
 ---
 
