@@ -76,12 +76,3 @@ Based on the above comparison, **SFML** emerges as the most suitable choice for 
 ## **7. Conclusion**
 
 After evaluating various graphical libraries, **SFML** stands out as the best choice for implementing the graphical components of the R-Type project. Its ease of use, performance, cross-platform support, and rich feature set make it ideal for game development without introducing unnecessary complexity.
-
----
-
-## **8. Recommendations**
-
-- **Use SFML** for rendering graphics, handling inputs, audio, and networking.
-- **Integrate SFML** into the project structure early to ensure a smooth workflow.
-- **Explore SFML Documentation** and tutorials to take advantage of its features.
-- **Future Consideration**: If performance optimization for 3D graphics becomes a priority, investigate OpenGL as a complementary option.
